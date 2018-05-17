@@ -1,5 +1,3 @@
-# Feature Draft of the FreeType Markdown Documentation
-
 This document details the proposed features for the
 markdown documentation of FreeType. It also includes
 details about current usage and what changes would
