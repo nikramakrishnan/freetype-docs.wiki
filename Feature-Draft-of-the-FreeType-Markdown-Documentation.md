@@ -22,6 +22,7 @@ be made to it.
     - [Current Usage](#current-usage)
     - [Proposed Usage](#proposed-usage)
 - [Markup Tags](#markup-tags)
+- [Other Markdown Features](#other-markdown-features)
 - [A note on comment blocks and tags](#a-note-on-comment-blocks-and-tags)
 - [References](#references)
 
@@ -216,6 +217,15 @@ Example Usage:
 This will be converted to the @Foo format with 
 `docmaker`.
 
+## Other Markdown Features
+
+Depending on the converter to be used, some features
+and/or extensions may or may not be available.
+
+Assuming [MkDocs] is used, it supports most of the
+[CommonMark Spec], along with a few handy extensions,
+which can be found [here][mkdocs-writing-docs].
+
 ## A note on comment blocks and tags
 
 The FreeType documentation comment blocks use two
@@ -231,7 +241,9 @@ formats. More information [here][docconverter].
 [MkDocs Documentation Reference][MkDocs Reference]  
 [FreeType API Reference][FreeType Reference]
 
-
+[Markdown Spec]: https://spec.commonmark.org/0.28/
+[MkDocs]: http://www.mkdocs.org
+[mkdocs-writing-docs]: http://www.mkdocs.org/user-guide/writing-your-docs/#markdown-extensions
 [docconverter]: https://github.com/nikramakrishnan/freetype-docs/blob/master/README.md
 [Markdown Cheatsheet]: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 [MkDocs Reference]: http://www.mkdocs.org/user-guide/writing-your-docs/
