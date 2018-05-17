@@ -1,3 +1,5 @@
+# Feature Draft of the FreeType Markdown Documentation
+
 This document details the proposed features for the
 markdown documentation of FreeType. It also includes
 details about current usage and what changes would
@@ -144,8 +146,17 @@ Example 1: C code
 </code></pre>
 
 Example 2: Pseudo code
+
 <pre lang="no-highlight"><code>```
-  #define FT_ENC_TAG( value, a, b, c, d )  value                   
+  FT_GlyphSlot  slot     = face->glyph;
+  FT_Pos        origin_x = 0;
+
+
+  for all glyphs do
+    (...)
+
+    origin_x += slot->rsb_delta - slot->lsb_delta;
+  endfor                   
 ```
 </code></pre>
 
