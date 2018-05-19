@@ -212,7 +212,7 @@ Example Usage:
 ```
 
 **Note**: Currently, the `<Foo>` format is also in use.
-This will be converted to the @Foo format with 
+This will be converted to the `@Foo` format with 
 `docmaker`.
 
 ## Other Markdown Features
@@ -221,7 +221,7 @@ Depending on the converter to be used, some features
 and/or extensions may or may not be available.
 
 Assuming [MkDocs] is used, it supports most of the
-[CommonMark Spec], along with a few handy extensions,
+[CommonMark Spec][Markdown Spec], along with a few handy extensions,
 which can be found [here][mkdocs-writing-docs].
 
 ## A note on comment blocks and tags
