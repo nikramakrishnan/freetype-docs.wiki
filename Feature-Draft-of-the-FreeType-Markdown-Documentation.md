@@ -188,11 +188,11 @@ HTML tables are also understood by markdown.
 ### Current Usage
 Example:
 ```
-@Input:                                                               
-   pathname   :: A path to the font file.                             
-                                                                      
-   face_index :: See @FT_Open_Face for a detailed description of this 
-                 parameter.    
+@Input:
+  pathname   :: A path to the font file.
+
+  face_index :: See @FT_Open_Face for a detailed description of this
+                parameter.
 ```
 
 ### Proposed Usage
@@ -200,6 +200,21 @@ Example:
 I plan to retain this, as making a markdown table is tedious
 and the current format can be converted to a markdown table
 while parsing.
+
+(Added based on [suggestion][table-suggestion] on mailing list)  
+We avoid the vertical alignment of `::', to make it easier to 
+add new fields.
+
+Example:
+```
+@Input:
+  pathname ::
+    A path to the font file.
+
+  face_index ::
+    See @FT_Open_Face for a detailed description of this
+    parameter.
+```
 
 
 ## Markup Tags
@@ -212,15 +227,15 @@ Example Usage:
   /************************************************************************
    *                                                                       
    * @Function:                                                            
-   *    FT_Do_Magic                                                   
+   *   FT_Do_Magic                                                   
    *                                                                       
    * @Description:                                                         
-   *    A function that performs magic                                           
+   *   A function that performs magic                                           
    *                                                                       
    * @Input:                                                               
-   *    object :: Object to perform magic on                          
+   *   object :: Object to perform magic on                          
    *                                                                       
-   *    spell  :: The spell to perform        
+   *   spell  :: The spell to perform        
    */
 ```
 
@@ -252,6 +267,7 @@ formats. More information [here][docconverter].
 [MkDocs Documentation Reference][MkDocs Reference]  
 [FreeType API Reference][FreeType Reference]
 
+[table-suggestion]: http://lists.nongnu.org/archive/html/freetype-devel/2018-05/msg00114.html
 [Markdown Spec]: https://spec.commonmark.org/0.28/
 [MkDocs]: http://www.mkdocs.org
 [mkdocs-writing-docs]: http://www.mkdocs.org/user-guide/writing-your-docs/#markdown-extensions
