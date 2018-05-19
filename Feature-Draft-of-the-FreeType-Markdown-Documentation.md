@@ -108,6 +108,19 @@ I plan to retain the `@foo` format in the documentation for
 convenience, and convert this to a markdown-supported format
 while parsing the documentation.  
 
+Example:
+```
+Header file:
+An FT_List iterator function that is called during a list parse    
+by @FT_List_Iterate. 
+
+Markdown output:
+An FT_List iterator function that is called during a list parse    
+by [FT_List_Iterate](ft2-list_processing.md#FT_List_Iterate). 
+
+
+```
+
 ## Code Blocks
 
 ### Markdown Usage
