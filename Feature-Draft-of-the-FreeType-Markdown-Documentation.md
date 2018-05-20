@@ -241,7 +241,7 @@ Example Usage:
 
 **Note**: Currently, the `<Foo>` format is also in use.
 This will be converted to the `@Foo` format with 
-`docmaker`.
+`docconverter`.
 
 ## Other Markdown Features
 
