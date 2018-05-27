@@ -103,7 +103,7 @@ For convenience and to cater to specific needs of the FreeType documentation,
 some features have been added or retained, which are not part of the standard
 markdown syntax. These will be converted to standard markdown by the modified
 docmaker. Although this documentation approach can be adopted by anybody,
-I would really like to call it 'FreeType Flavoured Markdown' :smile:
+I would really like to call it 'FreeType Flavoured Markdown' :smile:.
 
 The draft can be read on the [wiki page][markdown-draft] of the same
 repository.
@@ -138,7 +138,7 @@ on GitHub. More information can be found in the [README.md] file.
 ### Outcome
 
 Current documentation syntax fully converted to markdown, along with specific
-extra features (part of the FreeType Flavored Markdown).
+extra features (part of the FreeType Flavoured Markdown).
 
 ## Conclusion
 
