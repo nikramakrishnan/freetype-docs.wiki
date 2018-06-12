@@ -98,11 +98,11 @@ am using a [custom JavaScript snippet][custom-js] to workaround this issue.
 
 The two weeks were spent on:
 * Converting all comments to the 'light' format in the FreeType repository.
-* Enabling and adding more conversion functions to [`markify`](markify) to
+* Enabling and adding more conversion functions to [`markify`][markify] to
 make the documentation further compatible with markdown syntax.
 * Evaluating HTML documentation converters and seleting a candidate for
 further development and testing.
-* Modifying the docmaker to emit markdown.
+* Modifying docmaker to emit markdown.
 
 Like before, these two weeks also involved a lot of communication with the
 mentors and community. Many members provided valuable feedback, which helped
