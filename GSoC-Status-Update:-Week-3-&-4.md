@@ -3,7 +3,7 @@ with docmaker (docwriter?) and website generation.
 
 The first few days were spent on adding more functionality to 
 [`markify`][markify] and getting the documentation ready for the new
-Markdown experience. This was followed by modifying the docmaker so
+Markdown experience. This was followed by modifying docmaker so
 that it can emit markdown.
 
 - [Part 1: Comment Format Conversion on Master](#part-1-comment-format-conversion-on-master)
@@ -61,8 +61,8 @@ MkDocs. The theme would be modified according to FreeType's requirement.
 
 ## Part 3: Docmaker Can Speak Markdown?!
 
-I started working on modifying the docmaker, so that it could emit
-markdown. There were a few decisions and some problems I faced with this:
+I started working on modifying docmaker, so that it could emit markdown. 
+There were a few decisions and some problems I faced with this:
 
 * Using the "three backtics" markdown syntax would mean no cross-references
 in code blocks, because markdown does not support this as such. I decided to
