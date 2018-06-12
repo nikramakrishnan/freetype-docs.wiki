@@ -87,7 +87,7 @@ complete, and the code can be viewed on the [freetype-docwriter] repository.
 ## Other issues
 
 * Links to field entries were going to the wrong position, due to the topbar
-covering the element. I filed an [issue](mkdocs-issue) on the mkdocs-material
+covering the element. I filed an [issue][mkdocs-issue] on the mkdocs-material
 repository, but it seems that there is no general fix for this. Currently I
 am using a [custom JavaScript snippet][custom-js] to workaround this issue.
 
