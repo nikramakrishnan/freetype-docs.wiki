@@ -73,3 +73,8 @@
 #define ft_encoding_adobe_custom    FT_ENCODING_ADOBE_CUSTOM
 #define ft_encoding_apple_roman     FT_ENCODING_APPLE_ROMAN
 ```
+
+Corresponding to&nbsp;0, this value is used as the default glyph load operation. In this case, the following happens:
+1. FreeType looks for a bitmap for the glyph corresponding to the face's current size. If one is found, the function returns. The bitmap data can be accessed from the glyph slot (see note below).
+2. If no embedded bitmap is searched for or found, FreeType looks for a scalable outline. If one is found, it is loaded from the font file, scaled to device pixels, then &lsquo;hinted&rsquo; to the pixel grid in order to optimize it. The outline data can be accessed from the glyph slot (see note below).
+Note that by default the glyph loader doesn't render outlines into bitmaps. The following flags are used to modify this default behaviour to more specific and useful cases.
