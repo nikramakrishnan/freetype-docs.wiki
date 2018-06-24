@@ -70,7 +70,7 @@ part of a subsection. All tags are lowercase by convention.
 Public Header Definitions
 -------------------------
 The public headers for FreeType have their names defined in
-`include/freetype/comfig/ftheader.h`. Any new public header file must
+`include/freetype/config/ftheader.h`. Any new public header file must
 be defined here, in the following format:
 
     #define FT_NEWNAME_H  <freetype/newname.h>
