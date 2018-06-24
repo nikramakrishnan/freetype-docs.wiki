@@ -61,7 +61,7 @@ As a convention, all keywords are written in lowercase.
 Other Tags
 ----------
 Except the ones given above, any other tags will be added as a
-subsection. All tags are lowercase by convention.
+part of a subsection. All tags are lowercase by convention.
 
 Public Header Definitions
 -------------------------
