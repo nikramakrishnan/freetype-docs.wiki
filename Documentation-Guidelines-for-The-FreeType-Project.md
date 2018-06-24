@@ -1,5 +1,5 @@
 **NOTE**: This document is a draft, and the guidelines here will only
-be valid after [markdown conversion](../Feature-Draft-of-the-FreeType-Markdown-Documentation)
+be valid after [markdown conversion](Feature-Draft-of-the-FreeType-Markdown-Documentation)
 is completely implemented.
 
 This document contains guidelines for writing and maintaining the
