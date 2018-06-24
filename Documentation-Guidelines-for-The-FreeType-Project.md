@@ -85,8 +85,8 @@ collection, a line with `/* */` should be added.
 Markdown Usage
 --------------
 All tags, except ones which define the name and title for a block
-support markdown in them. Most markdown rules given in John Gruber's
-markdown guide are acceptable:
+support markdown in them. Docwriter uses a markdown parser that
+follows rules given in John Gruber's markdown guide:
 
   https://daringfireball.net/projects/markdown/syntax
 
