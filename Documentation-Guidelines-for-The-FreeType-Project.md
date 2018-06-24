@@ -227,3 +227,10 @@ A tilde can be used to create non-breaking space. For example:
 Is converted to:
 
     The encoding value&nbsp;0 is reserved.
+
+----------------------------------------------------------------------
+
+Copyright Notice (to be added)
+
+
+--- end of DOCUMENTATION ---
