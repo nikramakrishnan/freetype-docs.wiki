@@ -75,7 +75,7 @@ be defined here, in the following format:
 
     #define FT_NEWNAME_H  <freetype/newname.h>
 
-Where 'newname' is the name of the header file.
+Where `newname` is the name of the header file.
 
 This macro is combined with the file location of a sub-section and
 printed with the object.
@@ -124,7 +124,7 @@ unintentional, this is correct markdown behavior.
 For inline code, wrap the sequence with backticks (see inline code).
 This renders symbols correctly without modifications. If a symbol is
 absolutely required outside of an inline code block or code sequence,
-escape it with a backslash (\* \_).
+escape it with a backslash (`\* \_`).
 
 Lists
 -----
@@ -138,22 +138,23 @@ Ordered lists with numbers:
     1. This is an ordered list.
     2. Brackets after numbers won't work.
 
-Note that any form of indented lists aren't supported.
+To continue a list over multiple paragraphs, indent them with atleast
+4 spaces. For example:
 
-To continue a list over multiple paragraphs, start the paragraphs with
-a tilde (~) character. For example:
+    1.  Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+        Aliquam hendrerit mi posuere lectus. Vestibulum enim wisi,
+        viverra nec, fringilla in, laoreet vitae, risus.
 
-    1. Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
-    Aliquam hendrerit mi posuere lectus. Vestibulum enim wisi,
-    viverra nec, fringilla in, laoreet vitae, risus.
+        Donec sit amet nisl. Aliquam semper ipsum sit amet velit.
+        Suspendisse id sem consectetuer libero luctus adipiscing.
 
-    ~Donec sit amet nisl. Aliquam semper ipsum sit amet velit.
-    Suspendisse id sem consectetuer libero luctus adipiscing.
-
-    2. This is the second list item.
+    2.  This is the second list item.
 
     This paragraph is not a part of the list.
 
+More information on lists in markdown is available at
+
+  https://daringfireball.net/projects/markdown/syntax#list
 
 Cross-references
 ----------------
@@ -164,7 +165,7 @@ Other sub-sections can be linked with the `@` symbol:
       itself, it is possible to control its behaviour with 
       @FT_Property_Set and @FT_Property_Get.
 
-If fields in the `values` table of another sub-section is linked, the
+If a field in the `values` table of another sub-section is linked, the
 link leads to its parent sub-section.
 
 Links and Images
@@ -209,8 +210,8 @@ Tables are used to list values, input and other fields. The FreeType
 Flavored Markdown adopts a simple approach to tables with two columns,
 or field definition tables.
 
-Field definition names may have alphanumeric, underscore and the '.'
-characters. This is followed by '::'. The following lines are the
+Field definition names may have alphanumeric, underscore and the `.`
+characters. This is followed by `::`. The following lines are the
 second column of the table. A field definition ends with the start of
 another field defintion, or a markup tag.
 
