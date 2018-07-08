@@ -4,9 +4,9 @@ documentation. This document summarizes the work done in the last 2 weeks.
 - [Part 1: Generating the MkDocs Configuration File](#part-1-generating-the-mkdocs-configuration-file)
     - [Outcome](#outcome)
 - [Part 2: Browsing the docs locally](#part-2-browsing-the-docs-locally)
-    - [Outcome](#outcome-2)
+    - [Outcome](#outcome-1)
 - [Part 3: @Foobar, @foobar or @FooBar?!](#part-3-foobar-foobar-or-foobar)
-    - [Outcome](#outcome-3)
+    - [Outcome](#outcome-2)
 - [Conclusion (tl;dr)](#conclusion-tldr)
 - [What's Next](#whats-next)
 
