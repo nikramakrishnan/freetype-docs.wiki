@@ -1,5 +1,3 @@
-# GSoC Status Update: Week 5 & 6
-
 6 weeks of GSoC are complete, and we've achieved quite a lot with the API
 documentation. This document summarizes the work done in the last 2 weeks.
 
