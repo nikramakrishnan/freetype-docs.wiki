@@ -7,8 +7,8 @@ documentation for the FreeType Library.
 
 Introduction
 ------------
-Documentation is an extremely important part of any project. It is
-important that we maintain consistency in documentation.
+Documentation is an extremely important part of any project, and it
+helps a lot if it uses consistent syntax and layout.
 
 The documentation for the FreeType library is maintained in header
 files in the `include/` directory in the form of code comments. These
@@ -27,7 +27,7 @@ them are listed in `include/freetype/ftchapters.h`. Any unlisted
 section is added to the 'Miscellaneous' chapter.
 
 Sections may contain sub-sections which consist of properties,
-enumerations and other data types.
+enumerations, and other data types.
 
 Comment Blocks
 --------------
@@ -35,13 +35,13 @@ Documentation blocks follow a specific format:
 
     /************************************ (Ends on column 77)
      *
-     *                                    (1 asterisk, then content)
+     *                                    (1 asterisk, 1 space, then content)
      *
      */                                   (End of block)
 
 Markup Tags
 -----------
-Markup tags are used to indicate what's next. The syntax for a tag is:
+Markup tags are used to indicate what comes next. The syntax for a tag is:
 
     @foo:
 
@@ -49,14 +49,15 @@ An `@`, followed by the tag, and then `:`.
 
 Reserved Tags
 -------------
-There are some keywords that have special meanings to docwriter.
+There are some keywords that have a special meaning to docwriter.
 As a convention, all keywords are written in lowercase.
 
 * chapter: Defines a chapter. Usually the title with underscores.
 * sections: List of sections in the chapter, in order.
-* section: Defines the start/continuation of a section.
-* title: Title for a chapter/section. May contain spaces.
-* abstract: The abstract for a section, visible in the TOC.
+* section: Defines the start or continuation of a section.
+* title: Title for a chapter or section. May contain spaces.
+* abstract: The abstract for a section, visible in the table of
+            contents (TOC).
 * description: Detailed description of a tag (except chapters), shown
                as synopsis.
 * values: A list of 'values' for the tag. These values are used for
@@ -71,7 +72,7 @@ Public Header Definitions
 -------------------------
 The public headers for FreeType have their names defined in
 `include/freetype/config/ftheader.h`. Any new public header file must
-be defined here, in the following format:
+be defined in this file, in the following format:
 
     #define FT_NEWNAME_H  <freetype/newname.h>
 
@@ -88,7 +89,7 @@ collection, a line with `/* */` should be added.
 
 Markdown Usage
 --------------
-All tags, except ones which define the name and title for a block
+All tags, except the ones that define the name and title for a block
 support markdown in them. Docwriter uses a markdown parser that
 follows rules given in John Gruber's markdown guide:
 
@@ -99,8 +100,8 @@ referred to as the **FreeType Flavored Markdown**.
 
 Headers
 -------
-Markdown headers should not be used directly, becuase these are added
-based on section titles, sub-section names and tags. However, if a
+Markdown headers should not be used directly, because these are added
+based on section titles, sub-section names, and tags. However, if a
 header needs to be added, note the following:
 
 * Section title on top of the page is H1.
@@ -118,10 +119,10 @@ asterisk for italics) are supported, it is recommended to use the
 above for consistency.
 
 Note that there may be cases where having two asterisks or underscores
-in a line may lead to text being pickd up as italics/bold. Although
+in a line may lead to text being picked up as italics or bold. Although
 unintentional, this is correct markdown behavior. 
 
-For inline code, wrap the sequence with backticks (see inline code).
+For inline code, wrap the sequence with backticks (see below).
 This renders symbols correctly without modifications. If a symbol is
 absolutely required outside of an inline code block or code sequence,
 escape it with a backslash (`\* \_`).
@@ -130,16 +131,16 @@ Lists
 -----
 Unordered lists can be created with asterisks:
 
-    * Unordered list can use asterisks.
+    * Unordered list items can use asterisks.
     * Another list item.
 
-Ordered lists with numbers:
+Ordered lists start with numbers:
 
-    1. This is an ordered list.
+    1. This is an ordered list item.
     2. Brackets after numbers won't work.
 
-To continue a list over multiple paragraphs, indent them with atleast
-4 spaces. For example:
+To continue a list over multiple paragraphs, indent them with at least
+four spaces. For example:
 
     1.  Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
         Aliquam hendrerit mi posuere lectus. Vestibulum enim wisi,
@@ -180,7 +181,7 @@ To indicate a span of code, wrap it with backtick quotes (`):
 
     Use the `printf()` function.
 
-Cross-references, markdown and html styling do not work in inline code
+Cross-references, markdown, and html styling do not work in inline code
 sequences.
 
 Code and Syntax Highlighting
@@ -206,30 +207,30 @@ code blocks.
 
 Tables
 ------
-Tables are used to list values, input and other fields. The FreeType
+Tables are used to list values, input, and other fields. The FreeType
 Flavored Markdown adopts a simple approach to tables with two columns,
 or field definition tables.
 
-Field definition names may have alphanumeric, underscore and the `.`
+Field definition names may contain alphanumeric, underscore, and the `.`
 characters. This is followed by `::`. The following lines are the
 second column of the table. A field definition ends with the start of
-another field defintion, or a markup tag.
+another field definition, or a markup tag.
 
     @Input:
       pathname ::
-          A path to the font file.
+        A path to the font file.
 
       face_index ::
-          See @FT_Open_Face for a detailed description of this
-          parameter.
+        See @FT_Open_Face for a detailed description of this
+        parameter.
 
 Non-breaking Space
 ------------------
-A tilde can be used to create non-breaking space. For example:
+A tilde can be used to create a non-breaking space. The example
 
     The encoding value~0 is reserved.
 
-Is converted to:
+is converted to
 
     The encoding value&nbsp;0 is reserved.
 
