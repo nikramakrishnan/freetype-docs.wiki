@@ -107,7 +107,8 @@ header needs to be added, note the following:
 * Section title on top of the page is H1.
 * Sub-section titles are H2.
 * Parts of sub-sections are H4.
-* Any header added will be visible in the TOC of the page.
+* Any header added will be visible in the Table of Contents (TOC) of
+  the page.
 
 Emphasis
 --------
