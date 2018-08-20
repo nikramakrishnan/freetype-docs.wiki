@@ -56,8 +56,8 @@ As a convention, all keywords are written in lowercase.
 * sections: List of sections in the chapter, in order.
 * section: Defines the start or continuation of a section.
 * title: Title for a chapter or section. May contain spaces.
-* abstract: The abstract for a section, visible in the table of
-            contents (TOC).
+* abstract: The abstract for a section, visible in the Table of
+            Contents (TOC).
 * description: Detailed description of a tag (except chapters), shown
                as synopsis.
 * values: A list of 'values' for the tag. These values are used for
