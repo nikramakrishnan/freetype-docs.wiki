@@ -1,19 +1,12 @@
-**NOTE**: This document is a draft, and the guidelines here will only
-be valid after [markdown conversion](Feature-Draft-of-the-FreeType-Markdown-Documentation)
-is completely implemented.
-
-This document contains guidelines for writing and maintaining the
-documentation for the FreeType Library.
-
 Introduction
 ------------
 Documentation is an extremely important part of any project, and it
 helps a lot if it uses consistent syntax and layout.
 
 The documentation for the FreeType library is maintained in header
-files in the `include/` directory in the form of code comments. These
+files in the `include/` directory in the form of code comments.  These
 comments are extracted and organized by 'docwriter' (previously
-'docmaker'). The generated docs can be viewed in the
+'docmaker').  The generated docs can be viewed in the
 `docs/reference/site/` directory after running `make refdoc`.
 
 Documentation comments follow a specific structure and format as
@@ -22,8 +15,8 @@ described below.
 Documentation Structure
 -----------------------
 The documentation is divided into multiple chapters, which contain
-sections relevant to it. The chapter details and sections contained in
-them are listed in `include/freetype/ftchapters.h`. Any unlisted
+sections relevant to it.  The chapter details and sections contained
+in them are listed in `include/freetype/ftchapters.h`.  Any unlisted
 section is added to the 'Miscellaneous' chapter.
 
 Sections may contain sub-sections which consist of properties,
@@ -41,7 +34,8 @@ Documentation blocks follow a specific format:
 
 Markup Tags
 -----------
-Markup tags are used to indicate what comes next. The syntax for a tag is:
+Markup tags are used to indicate what comes next.  The syntax for a
+tag is:
 
     @foo:
 
@@ -65,13 +59,13 @@ As a convention, all keywords are written in lowercase.
 
 Other Tags
 ----------
-Except the ones given above, any other tags will be added as a
-part of a subsection. All tags are lowercase by convention.
+Except the ones given above, any other tags will be added as a part of
+a subsection. All tags are lowercase by convention.
 
 Public Header Definitions
 -------------------------
 The public headers for FreeType have their names defined in
-`include/freetype/config/ftheader.h`. Any new public header file must
+`include/freetype/config/ftheader.h`.  Any new public header file must
 be defined in this file, in the following format:
 
     #define FT_NEWNAME_H  <freetype/newname.h>
@@ -84,24 +78,24 @@ printed with the object.
 Note on code blocks captured after comments
 -------------------------------------------
 All non-documentation lines after a documentation comment block are
-captured to be displayed as the code for the sub-section. To stop
+captured to be displayed as the code for the sub-section.  To stop
 collection, a line with `/* */` should be added.
 
 Markdown Usage
 --------------
 All tags, except the ones that define the name and title for a block
-support markdown in them. Docwriter uses a markdown parser that
+support markdown in them.  Docwriter uses a markdown parser that
 follows rules given in John Gruber's markdown guide:
 
   https://daringfireball.net/projects/markdown/syntax
 
-with a few exceptions and extensions, detailed below. This may also be
-referred to as the **FreeType Flavored Markdown**.
+with a few exceptions and extensions, detailed below.  This may also
+be referred to as the **FreeType Flavored Markdown**.
 
 Headers
 -------
 Markdown headers should not be used directly, because these are added
-based on section titles, sub-section names, and tags. However, if a
+based on section titles, sub-section names, and tags.  However, if a
 header needs to be added, note the following:
 
 * Section title on top of the page is H1.
@@ -120,8 +114,8 @@ asterisk for italics) are supported, it is recommended to use the
 above for consistency.
 
 Note that there may be cases where having two asterisks or underscores
-in a line may lead to text being picked up as italics or bold. Although
-unintentional, this is correct markdown behavior. 
+in a line may lead to text being picked up as italics or bold.
+Although unintentional, this is correct markdown behavior. 
 
 For inline code, wrap the sequence with backticks (see below).
 This renders symbols correctly without modifications. If a symbol is
@@ -141,13 +135,13 @@ Ordered lists start with numbers:
     2. Brackets after numbers won't work.
 
 To continue a list over multiple paragraphs, indent them with at least
-four spaces. For example:
+four spaces.  For example:
 
     1.  Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
-        Aliquam hendrerit mi posuere lectus. Vestibulum enim wisi,
+        Aliquam hendrerit mi posuere lectus.  Vestibulum enim wisi,
         viverra nec, fringilla in, laoreet vitae, risus.
 
-        Donec sit amet nisl. Aliquam semper ipsum sit amet velit.
+        Donec sit amet nisl.  Aliquam semper ipsum sit amet velit.
         Suspendisse id sem consectetuer libero luctus adipiscing.
 
     2.  This is the second list item.
@@ -208,12 +202,12 @@ code blocks.
 
 Tables
 ------
-Tables are used to list values, input, and other fields. The FreeType
+Tables are used to list values, input, and other fields.  The FreeType
 Flavored Markdown adopts a simple approach to tables with two columns,
 or field definition tables.
 
-Field definition names may contain alphanumeric, underscore, and the `.`
-characters. This is followed by `::`. The following lines are the
+Field definition names may contain alphanumeric, underscore, and the
+`.` characters. This is followed by `::`.  The following lines are the
 second column of the table. A field definition ends with the start of
 another field definition, or a markup tag.
 
@@ -237,7 +231,14 @@ is converted to
 
 ----------------------------------------------------------------------
 
-Copyright Notice (to be added)
+Copyright 2018 by
+Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg.
+
+This  file is  part of  the FreeType  project, and  may only  be used,
+modified,  and distributed  under the  terms of  the  FreeType project
+license,  LICENSE.TXT.  By  continuing to  use, modify,  or distribute
+this file you  indicate that you have read  the license and understand
+and accept it fully.
 
 
 --- end of DOCUMENTATION ---
