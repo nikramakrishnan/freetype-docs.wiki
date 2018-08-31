@@ -81,6 +81,16 @@ All non-documentation lines after a documentation comment block are
 captured to be displayed as the code for the sub-section.  To stop
 collection, a line with `/* */` should be added.
 
+General Formatting Conventions
+------------------------------
+* Use two spaces after a full stop ending a sentence.
+* Use appropriate uppercasing in titles. Refer
+  
+    https://english.stackexchange.com/a/34
+  
+  for more information.
+* Do not add trailing parentheses when citing a C function.
+
 Markdown Usage
 --------------
 All tags, except the ones that define the name and title for a block
