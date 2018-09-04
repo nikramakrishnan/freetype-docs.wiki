@@ -223,9 +223,9 @@ Flavored Markdown adopts a simple approach to tables with two columns,
 or field definition tables.
 
 Field definition names may contain alphanumeric, underscore, and the
-`.` characters.  This is followed by `::`.  The following lines are the
-second column of the table.  A field definition ends with the start of
-another field definition, or a markup tag.
+`.` characters.  This is followed by `::`.  The following lines are
+the second column of the table.  A field definition ends with the
+start of another field definition, or a markup tag.
 
     @Input:
       pathname ::
