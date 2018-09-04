@@ -52,21 +52,21 @@ Reserved Tags
 There are some keywords that have a special meaning to docwriter.
 As a convention, all keywords are written in lowercase.
 
-* `chapter`: Defines a chapter. Usually the title with underscores.
+* `chapter`: Defines a chapter.  Usually the title with underscores.
 * `sections`: List of sections in the chapter, in order.
 * `section`: Defines the start or continuation of a section.
-* `title`: Title for a chapter or section. May contain spaces.
+* `title`: Title for a chapter or section.  May contain spaces.
 * `abstract`: The abstract for a section, visible in the Table of
               Contents (TOC).
 * `description`: Detailed description of a tag (except chapters),
                  shown as synopsis.
-* `values`: A list of 'values' for the tag. These values are used for
+* `values`: A list of 'values' for the tag.  These values are used for
             cross-referencing.
 
 Other Tags
 ----------
 Except the ones given above, any other tags will be added as a part of
-a subsection. All tags are lowercase by convention.
+a subsection.  All tags are lowercase by convention.
 
 Public Header Definitions
 -------------------------
@@ -90,7 +90,7 @@ collection, a line with `/* */` should be added.
 General Formatting Conventions
 ------------------------------
 * Use two spaces after a full stop ending a sentence.
-* Use appropriate uppercasing in titles. Refer
+* Use appropriate uppercasing in titles.  Refer
   
   https://english.stackexchange.com/a/34
   
@@ -133,8 +133,8 @@ Note that there may be cases where having two asterisks or underscores
 in a line may lead to text being picked up as italics or bold.
 Although unintentional, this is correct markdown behavior. 
 
-For inline code, wrap the sequence with backticks (see below). This
-renders symbols correctly without modifications. If a symbol is
+For inline code, wrap the sequence with backticks (see below).  This
+renders symbols correctly without modifications.  If a symbol is
 absolutely required outside of an inline code block or code sequence,
 escape it with a backslash (like `\*` or `\_`).
 
@@ -223,8 +223,8 @@ Flavored Markdown adopts a simple approach to tables with two columns,
 or field definition tables.
 
 Field definition names may contain alphanumeric, underscore, and the
-`.` characters. This is followed by `::`.  The following lines are the
-second column of the table. A field definition ends with the start of
+`.` characters.  This is followed by `::`.  The following lines are the
+second column of the table.  A field definition ends with the start of
 another field definition, or a markup tag.
 
     @Input:
@@ -237,7 +237,7 @@ another field definition, or a markup tag.
 
 Non-breaking Space
 ------------------
-A tilde can be used to create a non-breaking space. The example
+A tilde can be used to create a non-breaking space.  The example
 
     The encoding value~0 is reserved.
 
