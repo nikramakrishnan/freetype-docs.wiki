@@ -33,7 +33,10 @@ Documentation blocks follow a specific format:
      */                            (end of block)
 
 To make 'docwriter' recognize a comment block, there must be at least
-two asterisks in the first line.
+two asterisks in the first line.  As a consequence, you should change
+the second asterisk to something else if you want to prevent a comment
+block being handled by 'docwriter' (for example, change `/****/` to
+`/*#**/`).
 
 Markup Tags
 -----------
@@ -109,11 +112,11 @@ Headers
 -------
 Markdown headers should not be used directly, because these are added
 based on section titles, sub-section names, and tags.  However, if a
-header needs to be added, note the following:
+header needs to be added, note the following correspondence to HTML tags:
 
-* Section title on top of the page is H1.
-* Sub-section titles are H2.
-* Parts of sub-sections are H4.
+* Section title on top of the page is `H1`.
+* Sub-section titles are `H2`.
+* Parts of sub-sections are `H4`.
 * Any header added will be visible in the Table of Contents (TOC) of
   the page.
 
@@ -133,7 +136,7 @@ Although unintentional, this is correct markdown behavior.
 For inline code, wrap the sequence with backticks (see below).
 This renders symbols correctly without modifications. If a symbol is
 absolutely required outside of an inline code block or code sequence,
-escape it with a backslash (`\* \_`).
+escape it with a backslash (like `\*` or `\_`).
 
 Lists
 -----
@@ -185,7 +188,7 @@ Markdown syntax for links and images are fully supported.
 
 Inline Code
 -----------
-To indicate a span of code, wrap it with backtick quotes (`):
+To indicate a span of code, wrap it with backtick quotes (`` ` ``):
 
     Use the `printf()` function.
 
@@ -194,7 +197,7 @@ sequences.
 
 Code and Syntax Highlighting
 ----------------------------
-Blocks of code are fenced by lines with three back-ticks ``` followed
+Blocks of code are fenced by lines with three back-ticks `` ``` `` followed
 by the language name, if any (used for syntax highlighting), as
 demonstrated in the following example.
 
