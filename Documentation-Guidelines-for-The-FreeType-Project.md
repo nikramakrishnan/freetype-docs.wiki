@@ -26,11 +26,13 @@ Comment Blocks
 --------------
 Documentation blocks follow a specific format:
 
-    /************************************ (Ends on column 77)
+    /************************************ (should end on column 77)
      *
      *                                    (1 asterisk, 1 space, then content)
      *
-     */                                   (End of block)
+     */                                   (end of block)
+
+To make 'docwriter' recognize a comment block, there must be at least two asterisks in the first line.
 
 Markup Tags
 -----------
