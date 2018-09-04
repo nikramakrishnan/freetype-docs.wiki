@@ -26,13 +26,14 @@ Comment Blocks
 --------------
 Documentation blocks follow a specific format:
 
-    /************************************ (should end on column 77)
+    /***************************** (should end on column 77)
      *
-     *                                    (1 asterisk, 1 space, then content)
+     *                             (1 asterisk, 1 space, then content)
      *
-     */                                   (end of block)
+     */                            (end of block)
 
-To make 'docwriter' recognize a comment block, there must be at least two asterisks in the first line.
+To make 'docwriter' recognize a comment block, there must be at least
+two asterisks in the first line.
 
 Markup Tags
 -----------
@@ -48,16 +49,16 @@ Reserved Tags
 There are some keywords that have a special meaning to docwriter.
 As a convention, all keywords are written in lowercase.
 
-* chapter: Defines a chapter. Usually the title with underscores.
-* sections: List of sections in the chapter, in order.
-* section: Defines the start or continuation of a section.
-* title: Title for a chapter or section. May contain spaces.
-* abstract: The abstract for a section, visible in the Table of
-            Contents (TOC).
-* description: Detailed description of a tag (except chapters), shown
-               as synopsis.
-* values: A list of 'values' for the tag. These values are used for
-          cross-referencing.
+* `chapter`: Defines a chapter. Usually the title with underscores.
+* `sections`: List of sections in the chapter, in order.
+* `section`: Defines the start or continuation of a section.
+* `title`: Title for a chapter or section. May contain spaces.
+* `abstract`: The abstract for a section, visible in the Table of
+              Contents (TOC).
+* `description`: Detailed description of a tag (except chapters), shown
+                 as synopsis.
+* `values`: A list of 'values' for the tag. These values are used for
+            cross-referencing.
 
 Other Tags
 ----------
