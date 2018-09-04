@@ -58,8 +58,8 @@ As a convention, all keywords are written in lowercase.
 * `title`: Title for a chapter or section. May contain spaces.
 * `abstract`: The abstract for a section, visible in the Table of
               Contents (TOC).
-* `description`: Detailed description of a tag (except chapters), shown
-                 as synopsis.
+* `description`: Detailed description of a tag (except chapters),
+                 shown as synopsis.
 * `values`: A list of 'values' for the tag. These values are used for
             cross-referencing.
 
@@ -92,7 +92,7 @@ General Formatting Conventions
 * Use two spaces after a full stop ending a sentence.
 * Use appropriate uppercasing in titles. Refer
   
-    https://english.stackexchange.com/a/34
+  https://english.stackexchange.com/a/34
   
   for more information.
 * Do not add trailing parentheses when citing a C function.
@@ -133,8 +133,8 @@ Note that there may be cases where having two asterisks or underscores
 in a line may lead to text being picked up as italics or bold.
 Although unintentional, this is correct markdown behavior. 
 
-For inline code, wrap the sequence with backticks (see below).
-This renders symbols correctly without modifications. If a symbol is
+For inline code, wrap the sequence with backticks (see below). This
+renders symbols correctly without modifications. If a symbol is
 absolutely required outside of an inline code block or code sequence,
 escape it with a backslash (like `\*` or `\_`).
 
@@ -197,9 +197,9 @@ sequences.
 
 Code and Syntax Highlighting
 ----------------------------
-Blocks of code are fenced by lines with three back-ticks `` ``` `` followed
-by the language name, if any (used for syntax highlighting), as
-demonstrated in the following example.
+Blocks of code are fenced by lines with three back-ticks `` ``` ``
+followed by the language name, if any (used for syntax highlighting),
+as demonstrated in the following example.
 
     ```c
       x = y + z;
